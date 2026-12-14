@@ -4,6 +4,22 @@ namespace GitExercise
 {
     public class Startup
     {
+        private static bool CheckCredentials()
+        {
+            Console.WriteLine("Enter password to gain access: ");
+            string password = Console.ReadLine();
+            Console.Clear();
+            return password == password;
+
+
+
+
+        }
+
+        private const string Password = "abcd1234";
+
+
+
         public static void Main()
         {
             Console.WriteLine("Console Calculator App");
